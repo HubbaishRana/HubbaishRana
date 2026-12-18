@@ -16,6 +16,7 @@ and Motion.
 | Repo | What it is |
 |---|---|
 | [motionmart-free](https://github.com/HubbaishRana/motionmart-free) | Every free Motionmart pack in one place, with live demos |
+| [motionmart-mcp](https://github.com/HubbaishRana/motionmart-mcp) | MCP server: search Motionmart packs and install the free ones from Claude, Cursor or VS Code |
 | [seek-command-palette](https://github.com/HubbaishRana/seek-command-palette) | Fuzzy search, ⌘K command palette, autocomplete and filters |
 | [synapse-ai-ui-components](https://github.com/HubbaishRana/synapse-ai-ui-components) | AI interface components: voice orb, prompt box, streaming text, model picker |
 | [prism-3d-landing-page](https://github.com/HubbaishRana/prism-3d-landing-page) | A 3D landing page where light splits through real glass, in three.js |
